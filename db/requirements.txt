@@ -1,0 +1,15 @@
+pandas          # For loading and managing fake/true datasets
+numpy           # Numerical operations
+scikit-learn    # For TF-IDF extraction, train-test splitting, and metrics
+nltk            # For Stopword removal, Stemming, and Lemmatization
+beautifulsoup4  # For text cleaning (removing HTML tags/URLs)
+
+# Transformer Model & Deep Learning
+transformers    # For loading DistilBERT, tokenization, and the Trainer API
+datasets        # To efficiently manage and map tokenization to large datasets
+torch           # PyTorch backend for DistilBERT training
+accelerate      # Optimization for Hugging Face training loops
+
+# Deployment & Utilities
+tqdm            # For progress bars during training/processing
+matplotlib      # For visualizing training loss and accuracy

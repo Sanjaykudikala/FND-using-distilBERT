@@ -1,0 +1,27 @@
+venv/
+.venv
+__pycache__/
+*.pyc
+.env
+*.pptx
+*.docx
+__pycache__/
+*.pyc
+.env
+
+# datasets
+data/
+db/data/
+
+# models
+model/
+db/models/
+db/results/
+
+# checkpoints
+*.pt
+*.bin
+*.safetensors
+
+# large files
+*.csv
